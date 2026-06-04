@@ -1,4 +1,4 @@
-# Party game!
+# Party game! (DEMO VIEW ONLY)
 
 A production-ready, offline party challenge game inspired by Picolo. Built with Flutter + Riverpod.
 
